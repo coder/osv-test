@@ -11,6 +11,6 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "minimist": "^0.0.8"
+    "minimist": "^1.2.6"
   }
 }
