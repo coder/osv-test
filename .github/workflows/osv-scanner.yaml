@@ -20,7 +20,7 @@ concurrency:
 jobs:
   scan-vulnerable-lockfile:
     name: Scan vulnerable lockfile with OSV-Scanner
-    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.3.4
+    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.3.0
     with:
       scan-args: |-
         --lockfile=./fixtures/vulnerable/package-lock.json
